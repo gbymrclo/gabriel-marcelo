@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neamujane's Foodhub</title>
+    <style>
+        :root {
+            --pink: #F5D1D3;   
+            --white: #F0EEE9; 
+            --text: #4A4A4A;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color:burlywood;
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #c5984473;
+            padding: 1rem 0;
+            border-bottom: 2px solid var( burlywood);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover {
+            color: blanchedalmond;
+        }
+
+        .hero {
+            background-color: blanchedalmond;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            background: #c7a865;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .btn {
+            background-color: var(--brown);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            color: var(--text);
+            display: inline-block;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#recipes">Recipes</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+            <a href="HELP!">HELP!</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Neamujane's Foodhub</h1>
+        <p>hungry for more?</p>
+    </section>
+
+    <div class="container">
+        
+        <section id="recipes">
+            <h2 style="text-align:center">MAIN COURES</h2>
+            <div class="recipe-grid">
+                <div class="card">
+                    <img src="beef.jpg.jpg" alt="Recipe 1">
+                    <div class="card-content">
+                        <h3>Beef Stroganoff</h3>
+                        <p>Ingredients</p>
+                        <ul>
+                        <li>2 pounds beef chuck roast</li>
+                        <li>½ teaspoon salt</li>
+                       <li> ½ teaspoon ground black pepper</li> 
+                       <li> 4 ounces butter</li>
+                        <li>4 green onions, sliced (white parts only)</li>
+                       <li>4 tablespoons all-purpose flour</li> 
+                        <li>1 (10.5 ounce) can condensed beef broth</li>
+                        <li>1teaspoon prepared mustard</li>
+                        <li>1 (6 ounce) can sliced mushrooms, drained</li>
+                        <li>⅓ cup sour cream</li>
+                        <li>⅓ cup white wine</li>
+                         <li>salt and ground black pepper to taste</li>
+                        </ul>
+
+                        <p>Directions</p>
+                        <ul>
+                            <li> Step 1. Remove any fat and gristle from chuck roast; cut into strips ½-inch thick by 2-inches long. Season with ½ teaspoon salt and ½ teaspoon pepper.</li>
+                          <li> Step 2.Melt butter in a large skillet over medium heat. Add beef and brown quickly.</li>
+                          <li> Step 3.Push beef to one side of the skillet. Add onions; cook and stir for 3 to 5 minutes, then push to the side with beef.</li>
+                          <li> Step 4.Stir flour into pan juices on the empty side of the pan. Pour in beef broth and bring to a boil, stirring constantly. Reduce heat to low and stir in mustard. Cover and simmer until beef is tender, about 1 hour.</li>
+                          <li> Step 5.Five minutes before serving, stir in mushrooms, sour cream, and white wine. Cook until heated through; season with salt and pepper</li>
+                        </ul>
+
+                        <a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="one pot .jpg.htm" alt="Recipe 2">
+                    <div class="card-content">
+                        <h3>One-Pot Lemon Garlic Shrimp Orzo</h3>
+                        <p>Ingredients</p>
+                        <ul>
+                      <li>2 teaspoons olive oil</li>
+                          <li>5 cloves garlic, minced</li>
+                         <li>1/2 teaspoon Italian seasoning</li>
+                         <li>1 1/3 cups orzo pasta</li>
+                         <li>3 cups chicken bone broth</li>
+                        <li>1/4 teaspoon salt, or to taste</li>
+                         <li>1/4 teaspoon freshly ground black pepper</li>
+                          <li>8 ounces raw tiger shrimp, peeled and deveined, or more to taste</li>
+                         <li>handful of spinach, cut into thin strips</li>
+                          <li>zest of 1 lemon</li>
+                          <li>lemon juice, to taste</li>
+                        <li> 1 tablespoon grated Parmesan cheese</li>
+                        </ul>
+                         
+                        <p>Directions</p>
+                        <li> Step 1.Heat olive oil in a deep skillet over medium heat. Add garlic and Italian seasoning; sauté just until fragrant, 30 to 60 seconds.</li>
+                        <li> Step 2.Add orzo and stir to toast lightly, about 30 seconds. Pour in broth, add salt and pepper, and bring to a gentle boil.</li>
+                        <li> Step 3.Reduce heat to medium-low and simmer, stirring occasionally, until the orzo is nearly tender and most of the liquid is absorbed, 7 to 9 minutes.</li>
+                        <li> Step 4.Nestle shrimp into the orzo. Scatter spinach over the top. Add lemon zest and lemon juice. Cover and cook shrimp just until pink and opaque, turning once, 2 to 3 minutes per side.</li>
+                        <li> Step 5.Turn off heat. Stir in Parmesan cheese. Adjust seasoning to taste.</li>
+                        </ul>
+                        <a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="recipes">
+            <h2 style="text-align:center">DESERTS</h2>
+            <div class="recipe-grid">
+                <div class="card">
+                    <img src="pink food .jpg.jpg" alt="Recipe 2">
+                        <h4>Meringue Swirl Hearts</h4>
+                        <p>Ingredients</p>
+                        <ul>
+                            <li>3 large egg whites, at room temperature</li>
+                          <li>1/4 teaspoon cream of tartar</li>
+                          <li>1/8 teaspoon salt</li>
+                           <li>2/3 cup white sugar</li>
+                           <li>3/4 teaspoon vanilla extract</li>
+                           <li>1/8 teaspoon almond extract</li>
+                           <li>pink gel food coloring, such as AmeriColor® Deep Pink</li>
+
+                           <P>directions</P>
+                            <li> Preheat the oven to 225 degrees F (110 degrees C).
+                                 Line baking sheets with silicone baking mats or parchment paper.
+
+                                <li>Fit a large piping bag with a large open star tip.</li>
+                               <li>Fold the piping bag over a tall glass or jar.</li>
+                                <li>Using a small food-safe paintbrush, or the tip of a butter knife, paint 4 stripes of pink food coloring on the inside of the piping bag, making sure to leave space between each stripe. Set aside.</li>
+                                <li>In a large bowl, beat together egg whites, cream of tartar, and salt until soft peaks form.</li>
+                               <li>Gradually add in the sugar, no more than 1 tablespoon at a time, and mix well after each addition. Once all the sugar has been added, continue beating the mixture on medium-high speed until it forms stiff, glossy peaks. Add in vanilla and almond extract, and beat until incorporated.</li>
+                               <li>Carefully place meringue into the prepared piping bag. Pipe heart shapes onto the prepared pans, starting with the upper right side. Pipe a dollop of meringue and gently pull down and across slightly to form the tip of the heart</li>
+                                <li> Repeat on the left side, joining the two pieces of the heart at the bottom. If needed, use a toothpick to straighten out the point of the heart. Repeat piping of the hearts until meringue is all used up.</li>
+                               <li> Bake pans in the preheated oven for about 1 1/2 to 2 hours, rotating pans halfway through baking, until meringues feel firm to the touch. Turn the oven off and allow meringues to cool completely in the oven.</li>
+                               <li>Once cool, carefully peel the meringues off the parchment or silicone mats. Keep stored in an airtight container</li>
+
+                        </ul>
+                           <a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+                           
+                           <div class="card">
+                    <img src="tsikolit .jpg.jpg">
+                        <h5>Easy Microwave Chocolate Mug Cake</h5>
+                        <p>Ingredients</p>
+                        <ul>
+                            <li>¼ cup all-purpose flour</li>
+                          <li>¼ cup white sugar</li>
+                          <li>2 tablespoons unsweetened cocoa powder</li>
+                           <li>2/3 cup white sugar</li>
+                           <li>⅛ teaspoon baking soda</li>
+                           <li>⅛ teaspoon salt</li>
+                           <li>3 tablespoons milk</li>
+                           <li>2 tablespoons canola oil</li>
+                           <li>1 tablespoon water</li>
+                           <li>¼ teaspoon vanilla extract</li>
+                            <P>directions</P>
+                            <li> Gather all ingredients.</li>
+                                <li>Mix flour, sugar, cocoa powder, baking soda, and salt together in a large microwave-safe mug; stir in milk, canola oil, water, and vanilla extract.</li>
+                               <li>Fold the piping bag over a tall glass or jar.</li>
+                                <li>Cook in the microwave until cake is done in the middle, about 1 minute 45 seconds.</li>
+                                <li> enjoy!</li>
+                        </ul>
+
+                        <a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+
+             <div class="container">
+        
+        <section id="recipes">
+            <h2 style="text-align:center">drinks</h2>
+            <div class="recipe-grid">
+                <div class="card">
+                    <img src="boba tea.jpg.jpg" alt="Recipe 1">
+                    <div class="card-content">
+                        <h3>Dalgona coffee</h3>
+                        <p>Ingredients</p>
+                        <ul>
+                        <li>2 tbsp NESCAFÉ® Gold</li>
+                         <li>NESTLÉ Fresh Milk</li> 
+                         <li>1 tbsp White Sugar</li> 
+                         <li>1 tbsp Brown Sugar</li> 
+                          <li>2 tbsp Water</li> 
+                        </ul>
+
+                        <p>Directions</p>
+                        <ul>
+                            <li> Step 1. put som scafe gold on a glass mug then stir till it get foamy.</li>
+                          <li> Step 2.set up you milk and stir it well and put some sugar if needed.</li>
+                          <li> Step 3.get some glass and top it with some cocoa powder.</li>
+                          <li> Step 4.now enjoy your dalgona coffie</li>
+                        </ul>
+
+                        <a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+
+                <div class="recipe-grid">
+                <div class="card">
+                    <img src="matcha.jpg.png" alt="Recipe 1">
+                    <div class="card-content">
+                        <h3> Matcha latte </h3>
+                        <p>Ingredients</p>
+                        <ul>
+                        <li>Matcha: 1–2 tsp matcha powder (ceremonial or high-quality culinary grade)</li>
+                         <li>Water: 2–3 tbsp hot water (about 175°F/80°C)</li> 
+                         <li>Milk: 3/4 cup to 1 cup of milk (oat, almond, soy, or dairy)</li> 
+                         <li>Sweetener (Optional): 1-2 tsp maple syrup, honey, or agave</li> 
+                          <li>Ice (For Iced Version): 1 cup</li> 
+                        </ul>
+
+                        <p>Directions</p>
+                        <ul>
+                            <li> Step 1.Sift and Whisk the Matcha.</li>
+                          <li> Step 2.set up you milk and stir it well and put some sugar if needed.</li>
+                          <li> Step 3.get some glass and top it with some cocoa powder.</li>
+                          <li> Step 4. Combine and Serve</li>
+                        </ul><a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+
+        <section id="recipes">
+            <h2 style="text-align:center">APPITIZER</h2>
+            <div class="recipe-grid">
+                <div class="card">
+                    <img src="pinwill.jpg.png" alt="Recipe 1">
+                        <h4>Salami Pinwheels</h4>
+                        <p>Ingredients</p>
+                        <ul>
+                            <li> step 1. 1 sheet frozen puff pastry (thawed),</li>
+                             <li>  step 2 .1 package salami slices</li>
+                                <li> stwp 3. (optional, e.g., provolone or mozzarella).</li>
+
+                                <p>directions</p> 
+                             
+                            <li>Preheat oven to 400°F (200°C).</li>
+                           <li> Roll out the puff pastry sheet on a baking sheet.</li>
+                            <li>Cover the pastry with a single layer of salami slices. Add cheese if using.</li>
+                            <li>Roll the pastry tightly into a log.</li>
+                            <li>Slice the log into 1-inch thick wheels.</li>
+                           <li> Bake for 15-20 minutes, or until golden brown and flaky. </li>
+
+                        </ul><a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+
+            <div class="recipe-grid">
+                <div class="card">
+                    <img src="balls.jpg.png" alt="Recipe 1">
+                    <div class="card-content">
+                        <h4>Salami Pinwheels</h4>
+                        <p>Ingredients</p>
+                        <ul>
+                            <li> Goat Cheese </li>
+                             <li>  Cranberries</li>
+                                <li> Pistachios</li>
+                                <p>directions</p> 
+                             
+                            <li>Mash herbed goat cheese with chopped dried cranberries. Roll into 1-inch balls, then roll the balls in chopped toasted pistachios.</li>
+                           </ul><a href="#" class="btn">View Recipe</a>
+                    </div>
+                </div>
+
+
+        <hr style="margin: 60px 0; border: 0; border-top: 1px solid var(--pink);">
+
+        <section id="about" style="text-align:center">
+            <h2>About Us</h2>
+            <p>We believe that cooking shouldn't be complicated. Our mission is to provide simple, approachable recipes for every home cook, wrapped in a serene aesthetic that makes browsing a joy.</p>
+        </section>
+
+        <hr style="margin: 60px 0; border: 0; border-top: 1px solid var(--pink);">
+
+        <section id="contact">
+            <h2 style="text-align:center">Get in Touch</h2>
+            <div style="max-width: 500px; margin: auto;">
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn" style="width:100%">Send Message</button>
+                </form>
+            </div>
+
+
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Neamujane's Foodhub recipe. Stay Sweet.
+    </footer>
+
+</body>
+</html>
